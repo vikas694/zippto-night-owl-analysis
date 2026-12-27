@@ -1,0 +1,8 @@
+issue,rows_affected,fix,rows_before,rows_after
+Exact duplicate rows,1133,Kept one copy,340249,339116
+Same order_id from two source systems,2569,Kept one row per order_id,339116,336547
+Test orders,900,Removed,336547,335647
+"City spelling, case or spaces",102359,Mapped to 4 city names,340249,340249
+UTC timestamps,102224,Converted to IST,340249,340249
+Refunds as negative rows,10005,"Kept, linked to parent order",335647,335647
+Blank delivered_minutes,18666,Expected for refunds and cancellations,335647,335647

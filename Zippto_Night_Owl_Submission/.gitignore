@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*
+!data/raw/PLACE_DATA_FILES_HERE.txt
+outputs/*
+!outputs/README.txt
+!outputs/dashboard_data.csv
+!outputs/store_night_costs.csv
+!outputs/experiment_summary.csv
+!outputs/answers_q1_to_q11.csv
+!outputs/four_week_forecast.csv
+!outputs/weekly_orders.csv
+!outputs/data_quality_log.csv
+!outputs/margin_by_hour_band_city.csv
+!outputs/quality_summary.csv

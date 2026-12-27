@@ -1,0 +1,19 @@
+Measure,Result
+Group size — Free delivery,21098.0
+Group size — Control,20902.0
+Night orders per assigned user — Free delivery,0.746706
+Night orders per assigned user — Control,0.650129
+Night order frequency lift (%),14.85
+Frequency difference 95% CI low,0.06696
+Frequency difference 95% CI high,0.126193
+Frequency p-value,1.6609750493178342e-10
+Night conversion difference (percentage points),0.3531
+Night conversion p-value,0.3772794577213896
+Buyer AOV difference (₹),-0.45
+Buyer AOV p-value,0.8844623442198324
+Night CM per assigned user — Free delivery (before fixed store cost),27.821053189875816
+Night CM per assigned user — Control (before fixed store cost),40.298439871782605
+"Night CM difference per assigned user (₹, before fixed store cost)",-12.47738668190679
+Night CM difference 95% CI low (₹),-14.155426942734985
+Night CM difference 95% CI high (₹),-10.799346421078594
+Night CM p-value (before fixed store cost),5.502783936402812e-48
