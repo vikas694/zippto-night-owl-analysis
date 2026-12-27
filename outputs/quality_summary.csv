@@ -1,0 +1,7 @@
+check,value
+raw_rows,340249
+exact_duplicate_rows_removed,1133
+repeated_order_id_rows_removed,2569
+total_duplicate_rows_removed,3702
+test_orders_removed,900
+raw_utc_timestamp_rows,102224
